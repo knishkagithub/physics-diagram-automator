@@ -1,0 +1,15 @@
+You are a physics expert.
+
+From the following physics question, extract a structured representation.
+
+Return STRICT JSON with:
+- objects
+- parameters
+- motion
+- constraints
+- diagram_elements
+
+Question:
+{question}
+
+Return JSON only. Do not add explanations.

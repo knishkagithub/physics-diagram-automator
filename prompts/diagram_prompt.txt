@@ -1,0 +1,14 @@
+You are designing a physics diagram.
+
+Given this structured physics scene JSON:
+{scene_json}
+
+Return STRICT JSON with:
+- blocks (name, x, y)
+- springs (from, to)
+- arrows (type, on, direction)
+- labels
+
+Use simple relative coordinates.
+
+Return JSON only. Do not add explanations.

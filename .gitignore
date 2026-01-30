@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+temp_gen.py
+temp_diagram.png
+diagram_modified.png
+diagram_modified_reference.png
+generated_diagram.py
+list_models.py
+.streamlit/
